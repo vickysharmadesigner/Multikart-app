@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Tax Invoice</title>
+<style>
+body { font-family: Arial, sans-serif; font-size: 12px; margin: 0; padding: 0; }
+.container { padding: 20px; max-width: 800px; margin: auto; border: 1px solid #ccc; }
+.header { display: flex; justify-content: space-between; align-items: center; }
+.header img { height: 40px; }
+.title { font-size: 18px; font-weight: bold; text-align: right; }
+.section { margin-top: 20px; }
+table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+th, td { border: 1px solid #000; padding: 6px; text-align: left; }
+th { background: #f0f0f0; }
+.text-right { text-align: right; }
+.bold { font-weight: bold; }
+.signature { margin-top: 30px; text-align: right; }
+.footer { font-size: 12px; line-height: 20px; margin-top: 30px; }
+.highlight { font-weight: bold; font-style: italic; }
+</style>
+</head>
+<body>
+<div class="container">
+<div class="header">
+<img src="https://womancart-laravel-1.s3.ap-south-1.amazonaws.com/public/logo.webp" height="40">
+<div class="title">Tax Invoice</div>
+</div>
+
+<div class="section">
+<table>
+<tr>
+<td colspan="2" class="bold">Sold By</td>
+<td colspan="2"><b>Invoice</b> : WC-42868284-0013953<br></td>
+</tr>
+<tr>
+<td colspan="2">
+<b>WOMANCART LIMITED</b><br><br>
+F-14/57, 3rd Floor, Model Town 2, New Delhi - 110009<br>
+<b>Contact Number</b> : +91-9311866860<br>
+</td>
+<td colspan="2">
+<b>GSTIN</b> : 07AACCW2359K1Z1<br>
+<b>PAN</b> : AACCW2359K<br>
+<b>Place of Supply</b> : New Delhi 110009
+</td>
+</tr>
+<tr>
+<td colspan="4">
+<b>Invoice To:</b><br><br>
+<b>Deepika</b><br>
+My 186, gali no. 5, Shakarpur, Delhi, 110092,<br>
+9999315444
+</td>
+</tr>
+<tr>
+<td><b>Invoice ID</b> : WC-42868284-0013953</td>
+<td><b>Invoice Date</b> : 23/07/2025 08:30</td>
+<td colspan="2"><b>Payment Mode</b> : COD</td>
+</tr>
+</table>
+</div>
+
+<div class="section">
+<table>
+<tr>
+<th rowspan="2">Sr. No</th>
+<th rowspan="2">Item Name</th>
+<th colspan="2">Pricing</th>
+<th colspan="2">Discount</th>
+<th rowspan="2">Qty.</th>
+<th rowspan="2">Taxable Value</th>
+<th colspan="2">CGST</th>
+<th colspan="2">SGST</th>
+<th colspan="2">IGST</th>
+<th rowspan="2">Total</th>
+</tr>
+<tr>
+<th>MRP</th>
+<th>Sale Price</th>
+<th>(%)</th>
+<th>(₹)</th>
+<th>(%)</th>
+<th>(₹)</th>
+<th>(%)</th>
+<th>(₹)</th>
+<th>(%)</th>
+<th>(₹)</th>
+</tr>
+<tr>
+<td>1</td>
+<td>Philips Avent Natural Response Nipple 3M+ (SCY964/02)</td>
+<td>425.00</td>
+<td>360.00</td>
+<td>15</td>
+<td>63.75</td>
+<td>1</td>
+<td>305.08</td>
+<td>9</td>
+<td>27.46</td>
+<td>9</td>
+<td>27.46</td>
+<td>18</td>
+<td>0.00</td>
+<td>360.00</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Maybelline Instant Age Rewind eraser Concealer 142 Buttterscotch</td>
+<td>1729.00</td>
+<td>1383.20</td>
+<td>20</td>
+<td>345.80</td>
+<td>1</td>
+<td>1172.03</td>
+<td>9</td>
+<td>105.48</td>
+<td>9</td>
+<td>105.48</td>
+<td>18</td>
+<td>0.00</td>
+<td>1383.20</td>
+</tr>
+
+
+<tr class="bold">
+<td colspan="2">(Handling Charges)</td>
+<td colspan="2">0.00</td>
+<td colspan="2">0.00</td>
+<td>1</td>
+<td>0.00</td>
+<td>9</td>
+<td>0.00</td>
+<td>9</td>
+<td>0.00</td>
+<td>18</td>
+<td>0.00</td>
+<td colspan="3" class="text-right">0.00</td>
+</tr>
+<tr class="bold">
+<td colspan="2">(Shipping Charges)</td>
+<td colspan="2">50.00</td>
+<td colspan="2">0.00</td>
+<td>1</td>
+<td>42.37</td>
+<td>9</td>
+<td>3.81</td>
+<td>9</td>
+<td>3.81</td>
+<td>18</td>
+<td>0.00</td>
+<td colspan="3" class="text-right">50.00</td>
+</tr>
+<tr class="bold">
+<td colspan="6">Total</td>
+<td>2</td>
+<td>1519.75</td>
+<td></td>
+<td>136.75</td>
+<td></td>
+<td>136.75</td>
+<td></td>
+<td>0.00</td>
+<td colspan="3" class="text-right">50.00</td>
+</tr>
+
+</table>
+</div>
+
+<div class="section" align="right">
+<table style="width: 300px;">
+<tr>
+<td style="text-align: right; border: none;"><b>Bag Discount :</b></td>
+<td style="text-align: right; border: none;">₹ 409.55</td>
+</tr>
+<tr>
+<td style="text-align: right; border: none;"><b>Coupon Discount :</b></td>
+<td style="text-align: right; border: none;">₹ 0.00</td>
+</tr>
+<tr>
+<td style="text-align: right; border: none;"><b>Round Off :</b></td>
+<td style="text-align: right; border: none;">₹ -0.55</td>
+</tr>
+<tr>
+<td style="text-align: right; border: none;"><b>Total Savings :</b></td>
+<td style="text-align: right; border: none;">₹ 409.55</td>
+</tr>
+<tr style="font-size: 15px; font-weight:500; border-top: 1px solid #000;">
+<td style="text-align: right; border: none;"><b>Total Amount :</b></td>
+<td style="text-align: right; border: none;"><b>1793.00</b></td>
+</tr>
+</table>
+</div>
+
+<div class="footer" align="center">
+<p><b>Write to support@womancart.in for additional information about your order</b><br>
+All disputes/claims are subject to Delhi jurisdiction only.<br>
+<a href="">womancart.in</a>
+</p>
+</div>
+</div>
+</body>
+</html>

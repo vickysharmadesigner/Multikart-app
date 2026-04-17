@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" href="assets/images/favicon.png" type="image/x-icon" />
+<title>Multikart PWA App</title>
+<link rel="icon" href="assets/images/favicon.png" type="image/x-icon" />
+<link rel="apple-touch-icon" href="assets/images/favicon.png">
+<meta name="theme-color" content="#ff4c3b" />
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="multikart">
+<meta name="msapplication-TileImage" content="assets/images/favicon.png">
+<meta name="msapplication-TileColor" content="#FFFFFF">
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+<!--Google font-->
+<link href="https://fonts.googleapis.com/css?family=Lato:300,400,700,900" rel="stylesheet">
+<link rel="stylesheet" id="rtl-link" type="text/css" href="assets/css/vendors/bootstrap.css">
+<link rel="stylesheet" type="text/css" href="assets/css/vendors/slick-theme.css">
+<link rel="stylesheet" type="text/css" href="assets/css/vendors/slick.css">
+<link rel="stylesheet" type="text/css" href="assets/css/vendors/iconly.css">
+<link rel="stylesheet" id="change-link" type="text/css" href="assets/css/style.css">
+
+<style>
+.order-wrapper{
+max-width:560px;
+margin:40px auto;
+}
+
+.order-meta{
+font-size:.8rem;
+color:#6b7280;
+}
+
+.order-id{
+font-weight:500;
+color:#111827;
+}
+
+.order-date-top{
+font-size:.8rem;
+color:#6b7280;
+}
+
+.shipment-card{
+margin-top:.75rem;
+border-radius:16px;
+background:#f9fafb;
+padding:14px 16px 16px;
+box-shadow:0 1px 4px rgba(15,23,42,.04);
+}
+
+.shipment-header-title{
+font-size:.9rem;
+font-weight:600;
+color:#111827;
+}
+
+.shipment-header-sub{
+font-size:.8rem;
+color:#6b7280;
+}
+
+.shipment-badge{
+font-size:.75rem;
+padding:.25rem .7rem;
+border-radius:999px;
+background:#e5efff;
+color:#2563eb;
+font-weight:500;
+}
+
+.product-card{
+margin-top:12px;
+background:#fff;
+border-radius:14px;
+padding:10px 12px;
+box-shadow:0 2px 6px rgba(15,23,42,.05);
+display:flex;
+align-items:center;
+gap:.75rem;
+}
+
+.nykaa-now{
+position:absolute;
+top:.25rem;
+left:.5rem;
+font-size:.7rem;
+font-weight:700;
+text-transform:uppercase;
+color:#111827;
+}
+.nykaa-now span:first-child{
+color:#ff1b6b;
+}
+
+.product-img-wrap{
+position:relative;
+flex:0 0 60px;
+height:60px;
+border-radius:12px;
+overflow:hidden;
+background:#f3f4f6;
+}
+
+.product-img-wrap img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.product-info{
+flex:1 1 auto;
+min-width:0;
+}
+
+.product-title{
+font-size:.9rem;
+font-weight:500;
+color:#111827;
+white-space:nowrap;
+overflow:hidden;
+text-overflow:ellipsis;
+}
+
+.product-size{
+font-size:.78rem;
+color:#6b7280;
+}
+
+.product-chevron{
+flex:0 0 auto;
+color:#9ca3af;
+font-size:1rem;
+}
+
+@media (max-width:575.98px){
+.order-wrapper{
+margin:20px 12px;
+}
+}
+</style>
+
+</head>
+<body>
+<!-- header start -->
+<header>
+<div class="back-links">
+<a onclick="history.back()">
+<i class="iconly-Arrow-Left icli"></i>
+<div class="content"><h2>Order History</h2></div>
+</a>
+</div>
+</header>
+<!-- header end -->
+
+<!-- section start -->
+<section>
+<ul class="order-listing px-15 pt-3">
+
+
+<li class="pt-2">
+<div class="">
+<div class="d-flex justify-content-between align-items-start">
+<div>
+<div class="order-meta">Order ID:</div>
+<div class="order-id">NYK-314601532-2597939</div>
+</div>
+<div class="order-date-top">Mon, 24 Nov</div>
+</div>
+<div class="shipment-card">
+<div class="d-flex justify-content-between align-items-center mb-2">
+<div>
+<div class="shipment-header-title">Ongoing</div>
+</div>
+<a href=""><span class="shipment-badge">Track : Shipment 1</span></a>
+</div>
+<!-- Product row -->
+<a href="order-detail.html"><div class="product-card">
+<div class="product-img-wrap"><img src="assets/images/products/1.jpg"></div>
+<div class="product-info">
+<div class="product-title">Bontress Pro+ Hair Serum With Tetrapeptides - Redensyl, Procapil,...</div>
+<div class="product-size">60ml x 1</div>
+</div>
+</div></a>
+<!-- Product row -->
+<a href=""><div class="product-card">
+<div class="product-img-wrap"><img src="assets/images/products/2.jpg"></div>
+<div class="product-info">
+<div class="product-title">Bontress Pro+ Hair Serum With Tetrapeptides - Redensyl, Procapil,...</div>
+<div class="product-size">60ml</div>
+</div>
+</div></a>
+</div>
+<div class="shipment-card">
+<div class="d-flex justify-content-between align-items-center mb-2">
+<div>
+<div class="shipment-header-title">Delivered</div>
+<div class="shipment-header-sub">On Mon, 24 Nov</div>
+</div>
+<span class="shipment-badge">Shipment 2</span>
+</div>
+<!-- Product row -->
+<a href=""><div class="product-card">
+<div class="product-img-wrap"><img src="assets/images/products/3.jpg"></div>
+<div class="product-info">
+<div class="product-title">Bontress Pro+ Hair Serum With Tetrapeptides - Redensyl, Procapil,...</div>
+<div class="product-size">60ml</div>
+</div>
+</div></a>
+<!-- Product row -->
+<a href=""><div class="product-card">
+<div class="product-img-wrap"><img src="assets/images/products/4.jpg"></div>
+<div class="product-info">
+<div class="product-title">Bontress Pro+ Hair Serum With Tetrapeptides - Redensyl, Procapil,...</div>
+<div class="product-size">60ml</div>
+</div>
+</div></a>
+</div>
+
+</div>
+</li>
+
+
+<li class="pt-2">
+<div class="">
+<div class="d-flex justify-content-between align-items-start">
+<div>
+<div class="order-meta">Order ID:</div>
+<div class="order-id">NYK-314601532-2597939</div>
+</div>
+<div class="order-date-top">Mon, 24 Nov</div>
+</div>
+<div class="shipment-card">
+<div class="d-flex justify-content-between align-items-center mb-2">
+<div>
+<div class="shipment-header-title">Delivered</div>
+<div class="shipment-header-sub">On Mon, 24 Nov</div>
+</div>
+<!--<span class="shipment-badge">Shipment 2</span>-->
+</div>
+<!-- Product row -->
+<a href="order-detail.html"><div class="product-card">
+<div class="product-img-wrap"><img src="assets/images/products/3.jpg"></div>
+<div class="product-info">
+<div class="product-title">Bontress Pro+ Hair Serum With Tetrapeptides - Redensyl, Procapil,...</div>
+<div class="product-size">60ml</div>
+</div>
+</div></a>
+<!-- Product row -->
+<a href="order-detail.html"><div class="product-card">
+<div class="product-img-wrap"><img src="assets/images/products/4.jpg"></div>
+<div class="product-info">
+<div class="product-title">Bontress Pro+ Hair Serum With Tetrapeptides - Redensyl, Procapil,...</div>
+<div class="product-size">60ml</div>
+</div>
+</div></a>
+</div>
+
+</div>
+</li>
+
+
+</ul>
+</section>
+<div class="divider"></div>
+<!-- section end -->
+
+
+
+<!-- panel space start -->
+<section class="panel-space"></section>
+<!-- panel space end -->
+
+
+<!-- bottom panel start -->
+<div class="bottom-panel">
+<ul>
+<li><a href="index.html">
+<div class="icon">
+<i class="iconly-Home icli"></i>
+<i class="iconly-Home icbo"></i>
+</div>
+<span>home</span>
+</a></li>
+<li><a href="category.html">
+<div class="icon">
+<i class="iconly-Category icli"></i>
+<i class="iconly-Category icbo"></i>
+</div>
+<span>category</span>
+</a></li>
+<li><a href="cart.html">
+<div class="icon">
+<i class="iconly-Buy icli"></i>
+<i class="iconly-Buy icbo"></i>
+</div>
+<span>cart</span>
+</a></li>
+<li><a href="wishlist.html">
+<div class="icon">
+<i class="iconly-Heart icli"></i>
+<i class="iconly-Heart icbo"></i>
+</div>
+<span>wishlist</span>
+</a></li>
+<li class="active"><a href="profile.html">
+<div class="icon">
+<i class="iconly-Profile icli"></i>
+<i class="iconly-Profile icbo"></i>
+</div>
+<span>profile</span>
+</a></li>
+</ul>
+</div>
+<!-- bottom panel end -->
+
+
+
+<!-- latest jquery-->
+<script src="assets/js/jquery-3.3.1.min.js"></script>
+<script src="assets/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/slick.js"></script>
+<script src="assets/js/script.js"></script>
+</body>
+</html>
